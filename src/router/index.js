@@ -13,8 +13,4 @@ const router = createRouter({
   routes,
 })
 
-router.afterEach(to => {
-  document.title = '番茄鐘 | ' + to.meta.title
-})
-
 export default router

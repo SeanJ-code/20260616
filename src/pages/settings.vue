@@ -41,8 +41,3 @@
 
   const settings = useSettingsStore()
 </script>
-
-<route lang="yaml">
-meta:
-  title: 設定
-</route>

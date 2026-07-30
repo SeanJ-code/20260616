@@ -74,9 +74,10 @@
 
 <style scoped>
 svg {
-  width: 100px;
-  margin: 10px;
-  filter: drop-shadow(0px 0px 5px yellow);
+  width: 100%;
+  max-width: 100px;
+  margin: 0.12em;
+  filter: drop-shadow(0 0 5px rgba(255, 230, 90, 0.8));
 }
 path, circle {
   fill: transparent;

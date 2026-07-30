@@ -62,31 +62,6 @@
           </tbody>
         </v-table>
       </v-col>
-
-      <v-col cols="12">
-        <h1 class="text-center">已完成</h1>
-      </v-col>
-
-      <v-col cols="12">
-        <v-table>
-          <thead>
-            <tr>
-              <th>名稱</th>
-              <th>操作</th>
-            </tr>
-          </thead>
-
-          <tbody>
-            <tr v-for="item in list.finishedItems" :key="item.id">
-              <td>{{ item.text }}</td>
-
-              <td>
-                <v-btn icon="mdi-delete" @click="delFinishedItem(item.id)" />
-              </td>
-            </tr>
-          </tbody>
-        </v-table>
-      </v-col>
     </v-row>
   </v-container>
 </template>
@@ -143,14 +118,4 @@
     item.edit = false
     item.text = item.model
   }
-
-  const delFinishedItem = id => {
-    const idx = list.finishedItems.findIndex(item => item.id === id)
-    list.finishedItems.splice(idx, 1)
-  }
 </script>
-
-<route lang="yaml">
-meta:
-  title: 事項
-</route>
