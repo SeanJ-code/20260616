@@ -9,7 +9,7 @@ import VueRouter from 'vue-router/vite'
 
 // https://vitejs.dev/config/
 export default defineConfig(({ command }) => ({
-  base: './',
+  base: '/20260616/',
   plugins: [
     VueRouter({
       dts: command === 'serve' ? 'src/typed-router.d.ts' : false,
